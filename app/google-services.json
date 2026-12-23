@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "580928068630",
+    "project_id": "phonemarket-5b52e",
+    "storage_bucket": "phonemarket-5b52e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580928068630:android:8c767342cabee7266ae937",
+        "android_client_info": {
+          "package_name": "com.yourname.phonemarket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpxE6s68XPCrQ4AnQ8OzlzIuPF0InPjro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
